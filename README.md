@@ -16,6 +16,10 @@ Dibangun dengan **Tauri v2 + Rust**, installer **< 5 MB**, data tersimpan di dri
 
 [**Download**](https://github.com/DEEOGIKK/board.pemstd.versions/releases/latest) · [Website](https://board.pemstd.my.id) · [Dokumentasi teknis](pemstd-board-tauri.md)
 
+<br>
+
+<img src="docs/shot-kanban.webp" alt="Papan kanban PEMSTD BOARD" width="900">
+
 </div>
 
 ---
@@ -23,6 +27,7 @@ Dibangun dengan **Tauri v2 + Rust**, installer **< 5 MB**, data tersimpan di dri
 ## Daftar isi
 
 - [Fitur](#fitur)
+- [Tampilan](#tampilan)
 - [Download (pengguna biasa)](#download-pengguna-biasa)
 - [Build dari source (developer)](#build-dari-source-developer)
   - [1. Clone repo](#1-clone-repo)
@@ -57,6 +62,46 @@ Dibangun dengan **Tauri v2 + Rust**, installer **< 5 MB**, data tersimpan di dri
 | **Desktop** | Window frameless, snap window, F11 fullscreen, konfirmasi tutup, auto-update via GitHub Releases |
 
 Dokumentasi lengkap (arsitektur, struktur data, kontrak command Rust) ada di [`pemstd-board-tauri.md`](pemstd-board-tauri.md).
+
+---
+
+## Tampilan
+
+### Kanban
+
+<p align="center"><img src="docs/shot-kanban.webp" alt="Kanban tiga papan: Available, On Progress, Completed" width="900"></p>
+
+### Task bersarang & Roadmap
+
+<p align="center">
+  <img src="docs/shot-nested.webp" alt="Node induk dengan anak dan gambar tertanam" height="420">
+  &nbsp;
+  <img src="docs/shot-roadmap.webp" alt="Roadmap timeline dengan section berwarna" height="420">
+  &nbsp;
+  <img src="docs/shot-deadline.webp" alt="Kalender deadline project" height="420">
+</p>
+
+### Documents & Flowchart
+
+<p align="center">
+  <img src="docs/shot-docs.webp" alt="Editor Documents halaman A4" width="445">
+  &nbsp;
+  <img src="docs/shot-flow.webp" alt="Flowchart dengan node dan panah" width="445">
+</p>
+
+### File Container
+
+<p align="center"><img src="docs/shot-files.webp" alt="File Container dengan folder exports" width="900"></p>
+
+### Notch, Timer Fokus & Pengaturan
+
+<p align="center"><img src="docs/shot-notch.webp" alt="Notch dengan tombol cepat dan garis deadline" width="520"></p>
+
+<p align="center">
+  <img src="docs/shot-timer.webp" alt="Dialog pengaturan Timer Kerja" height="300">
+  &nbsp;
+  <img src="docs/shot-settings.webp" alt="Pengaturan bahasa, tema, warna aksen, dan latar belakang" height="300">
+</p>
 
 ---
 

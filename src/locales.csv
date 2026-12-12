@@ -1,0 +1,549 @@
+key,id,en
+lang.name,Bahasa Indonesia,English
+ui.buka_pemstd_my_id,Buka pemstd.my.id,Open pemstd.my.id
+ui.local_solo_simple,local · solo · simple,local · solo · simple
+ui.buat_workspace_dulu,Buat Workspace dulu,Create a Workspace first
+ui.workspace_adalah_folder_induk_tempat_sem,Workspace adalah folder induk tempat semua project disimpan.,A workspace is the parent folder where all your projects are stored.
+ui.mulai,Mulai,Start
+ui.selesai,Selesai,Finish
+ui.notes,Documents,Documents
+ui.flowchart,Flowchart,Flowchart
+ui.arsip,Arsip,Archive
+ui.pilih_rentang_waktu,Pilih rentang waktu,Select time range
+ui.bulan_sebelumnya,Bulan sebelumnya,Previous month
+ui.bulan_berikutnya,Bulan berikutnya,Next month
+ui.sen,Sen,Mon
+ui.sel,Sel,Tue
+ui.rab,Rab,Wed
+ui.kam,Kam,Thu
+ui.jum,Jum,Fri
+ui.sab,Sab,Sat
+ui.min,Min,Sun
+ui.jam_mulai,Jam mulai,Start time
+ui.jam_selesai,Jam selesai,End time
+ui.kembali_ke_hari_penuh,Kembali ke hari penuh,Back to full days
+ui.reset,Reset,Reset
+ui.jam,Jam,Hour
+ui.menit,Menit,Minute
+ui.batal,Batal,Cancel
+ui.kosongkan,Kosongkan,Clear
+ui.terapkan,Terapkan,Apply
+ui.hari_ini,Hari ini,Today
+ui.hapus,Hapus,Delete
+ui.ketik_task_baru_lalu_tekan_enter,Ketik task baru lalu tekan Enter...,Type a new task then press Enter...
+ui.available_tasks,Available Tasks,Available Tasks
+ui.today_tasks,Today Tasks,Today Tasks
+ui.completed,Completed,Completed
+ui.nama_task,Nama task,Task name
+ui.tutup_esc,Tutup (Esc),Close (Esc)
+ui.catatan,Catatan,Notes
+ui.list,• List,• List
+ui.drag_untuk_ubah_ukuran,Drag untuk ubah ukuran,Drag to resize
+ui.tautkan_ke_catatan,Tautkan ke Dokumen,Link to Document
+ui.tutup,Tutup,Close
+ui.tautkan_ke_flowchart,Tautkan ke Flowchart,Link to Flowchart
+ui.subtask,Subtask,Subtask
+ui.tambah_subtask_lalu_tekan_enter,Tambah subtask lalu tekan Enter…,Add a subtask then press Enter…
+ui.catatan_2,✎ Catatan,✎ Note
+ui.flowchart_2,⌥ Flowchart,⌥ Flowchart
+ui.hapus_2,🗑 Hapus,🗑 Delete
+ui.ok,OK,OK
+ui.catatan_global,Dokumen Global,Global Documents
+ui.drag_untuk_ubah_lebar,Drag untuk ubah lebar,Drag to resize width
+ui.notes_2,✎ Documents,✎ Documents
+ui.minimize_pulihkan,Minimize / Pulihkan,Minimize / Restore
+ui.tutup_notes,Tutup Documents,Close Documents
+ui.catatan_baru,+ Dokumen Baru,+ New Document
+ui.pilih_atau_buat_catatan,Pilih atau buat dokumen,Select or create a document
+ui.drag_untuk_ubah_tinggi,Drag untuk ubah tinggi,Drag to resize height
+ui.tampilkan_sembunyikan_daftar,Tampilkan / sembunyikan daftar,Show / hide list
+ui.perbesar_kecilkan,Perbesar / Kecilkan,Enlarge / Shrink
+ui.tutup_flowchart,Tutup Flowchart,Close Flowchart
+ui.flowchart_baru,+ Flowchart Baru,+ New Flowchart
+ui.pilih_atau_buat_flowchart,Pilih atau buat flowchart,Select or create a flowchart
+ui.nama_flowchart,Nama flowchart…,Flowchart name…
+ui.tempel_hasil_salin_ctrl_v,Tempel hasil salin (Ctrl+V),Paste copied items (Ctrl+V)
+ui.tempel,⎘ Tempel,⎘ Paste
+ui.tampilkan_semua_ke_tengah,Tampilkan semua / ke tengah,Show all / center
+ui.hapus_flowchart_ini,Hapus flowchart ini,Delete this flowchart
+ui.klik_tap_2_di_area_kosong_untuk_membuat_,Klik / tap 2× di area kosong untuk membuat node,Click / tap twice on an empty area to create a node
+ui.tahan_node_lalu_seret_ke_node_lain_untuk,Tahan node lalu seret ke node lain untuk menyambungkan,Hold a node and drag it onto another node to connect them
+ui.titik,◍ Titik,◍ Point
+ui.catatan_garis,Catatan garis…,Line note…
+ui.hapus_catatan,Hapus catatan,Delete note
+ui.salin,Salin,Copy
+ui.simpan_node_terpilih_sebagai_gambar_png,Simpan node terpilih sebagai gambar PNG,Save the selected nodes as a PNG image
+ui.export_png,Export PNG,Export PNG
+ui.geser,Geser,Move
+ui.batal_pilih,Batal pilih,Deselect
+ui.mode_geser_seret_untuk_memindahkan,Mode geser — seret untuk memindahkan,Move mode — drag to move
+ui.klik_untuk_fit_semua,Klik untuk fit semua,Click to fit all
+ui.judul_node,Judul node…,Node title…
+ui.klik_untuk_preview_layar_penuh,Klik untuk preview layar penuh,Click for a full-screen preview
+ui.ganti,Ganti,Replace
+ui.lepas_asset,Lepas asset,Detach asset
+ui.import_asset,📎 Import asset,📎 Import asset
+ui.gambar,🖼 Gambar,🖼 Image
+ui.video,🎞 Video,🎞 Video
+ui.audio,🔊 Audio,🔊 Audio
+ui.hapus_node,🗑 Hapus node,🗑 Delete node
+ui.sistem_siap,Sistem siap.,System ready.
+ui.versi_aplikasi,Versi aplikasi,App version
+ui.kontrol_jendela,Kontrol jendela,Window controls
+ui.fullscreen_f11,Fullscreen (F11),Fullscreen (F11)
+ui.keluar_fullscreen_f11,Keluar fullscreen (F11),Exit fullscreen (F11)
+ui.fullscreen,Fullscreen,Fullscreen
+ui.minimize,Minimize,Minimize
+ui.tutup_aplikasi,Tutup aplikasi,Close app
+ui.tutup_aplikasi_2,Tutup aplikasi?,Close the app?
+ui.perubahan_tersimpan_otomatis_yakin_mau_m,Perubahan tersimpan otomatis. Yakin mau menutup PEMSTD BOARD sekarang?,Changes are saved automatically. Are you sure you want to close PEMSTD BOARD now?
+ui.pengaturan,Pengaturan,Settings
+ui.bahasa,Bahasa,Language
+ui.tema,Tema,Theme
+ui.gelap,Gelap,Dark
+ui.terang,Terang,Light
+ui.otomatis_ikuti_os,Otomatis (ikuti OS),Automatic (follow OS)
+ui.latar_belakang_kanban,Latar belakang kanban,Kanban background
+ui.pilih_gambar,Pilih gambar…,Choose image…
+ui.hapus_gambar,Hapus gambar,Remove image
+ui.intensitas_blur,Intensitas blur,Blur intensity
+ui.belum_ada_gambar,Belum ada gambar,No image yet
+ui.latar_belakang_diganti,Latar belakang diganti.,Background updated.
+ui.latar_belakang_dihapus,Latar belakang dihapus.,Background removed.
+ui.gagal_menyimpan_latar_belakang,Gagal menyimpan latar belakang.,Failed to save the background.
+ui.file_itu_bukan_gambar,File itu bukan gambar.,That file is not an image.
+ui.browser_ini_belum_mendukung_akses_folder,Browser ini belum mendukung akses folder. Pakai Chrome / Edge di desktop.,This browser doesn't support folder access. Use Chrome / Edge on desktop.
+ui.tanpa_nama,Tanpa nama,Unnamed
+ui.workspace_folder_induk_berisi_semua_proj,Workspace = folder induk berisi semua project kamu. Pilih lokasi di dalam sebuah subfolder (browser menolak Documents / Desktop / Downloads langsung).,Workspace = the parent folder containing all your projects. Pick a location inside a subfolder (the browser rejects Documents / Desktop / Downloads directly).
+ui.buat_workspace,+ Buat Workspace,+ Create Workspace
+ui.buka_workspace_yang_sudah_ada,Buka workspace yang sudah ada,Open an existing workspace
+ui.workspace_lain,Workspace lain,Other workspace
+ui.buka_workspace_lain,Buka workspace lain…,Open another workspace…
+ui.buat_workspace_baru,Buat workspace baru…,Create a new workspace…
+ui.izinkan_akses_workspace,Izinkan akses workspace,Allow workspace access
+ui.new_project_ctrl_s,+ New Project,+ New Project
+ui.ganti_nama_project,Ganti nama project,Rename project
+ui.workspace_adalah_folder_induk_tempat_sem_2,Workspace adalah folder induk tempat semua project disimpan. Di dalamnya otomatis dibuat satu file penanda supaya mudah dibuka lagi walau ganti browser.,A workspace is the parent folder where all projects are stored. A marker file is created inside automatically so it's easy to reopen even after switching browsers.
+ui.workspace_x,Workspace “{0}”,Workspace “{0}”
+ui.klik_izinkan_akses_workspace_di_sidebar_,Klik 'Izinkan akses workspace' di sidebar untuk melanjutkan.,Click 'Allow workspace access' in the sidebar to continue.
+ui.workspace_masih_kosong,Workspace masih kosong,The workspace is still empty
+ui.klik_new_project_di_sidebar_untuk_membua,Klik '+ New Project' di sidebar untuk membuat project pertama.,Click '+ New Project' in the sidebar to create your first project.
+ui.pilih_project_di_sidebar,Pilih Project di Sidebar,Pick a Project in the Sidebar
+ui.pilih_salah_satu_project_atau_buat_proje,"Pilih salah satu project, atau buat project baru.","Pick a project, or create a new one."
+ui.buat_workspace_2,Buat workspace,Create workspace
+ui.folder_workspace_baru_akan_dibuat_di_dal,Folder workspace baru akan dibuat di dalam “{0}”.,A new workspace folder will be created inside “{0}”.
+ui.buat,Buat,Create
+ui.workspace_x_dibuat_sekarang_bisa_buat_pr,Workspace “{0}” dibuat. Sekarang bisa buat project pertama.,Workspace “{0}” created. You can now create your first project.
+ui.x_bukan_workspace_pemstd_file_x_tidak_di,“{0}” bukan workspace PEMSTD (file {1} tidak ditemukan).,“{0}” is not a PEMSTD workspace (file {1} not found).
+ui.workspace_x_dibuka_x_project_ditemukan,Workspace “{0}” dibuka — {1} project ditemukan.,Workspace “{0}” opened — {1} projects found.
+ui.izin_akses_workspace_ditolak,Izin akses workspace ditolak.,Workspace access permission denied.
+ui.workspace_x_siap_x_project,Workspace “{0}” siap — {1} project.,Workspace “{0}” is ready — {1} projects.
+ui.workspace_tidak_ditemukan_file_penandany,Workspace tidak ditemukan / file penandanya hilang. Pilih atau buat workspace lagi.,Workspace not found / its marker file is missing. Pick or create a workspace again.
+ui.project_yang_sedang_dibuka_sudah_tidak_a,Project yang sedang dibuka sudah tidak ada di workspace (folder dihapus/dipindah).,The open project no longer exists in the workspace (folder deleted/moved).
+ui.project_baru,Project baru,New project
+ui.folder_project_dibuat_di_dalam_workspace,Folder project dibuat di dalam workspace “{0}”.,The project folder was created inside workspace “{0}”.
+ui.project_baru_2,Project Baru,New Project
+ui.berhasil_pindah_ke_x,Berhasil pindah ke: {0},Switched to: {0}
+ui.hanya_nama_tampilan_yang_berubah_nama_fo,Nama folder di disk ikut berubah dari “{0}”.,The folder name on disk also changes from “{0}”.
+ui.rn_folder_1,Mengganti nama folder project…,Renaming project folder…
+ui.rn_folder_2,Project diganti nama: {0},Project renamed: {0}
+ui.simpan,Simpan,Save
+ui.tersimpan_auto_save,Tersimpan (Auto-save) ✓,Saved (Auto-save) ✓
+ui.kembali,← Kembali,← Back
+ui.pulihkan,♻ Pulihkan,♻ Restore
+ui.arsipkan,Arsipkan,Archive
+ui.tanpa_judul,Tanpa judul,Untitled
+ui.hapus_task_ini,Hapus task ini?,Delete this task?
+ui.arsipkan_task_ini,Arsipkan task ini?,Archive this task?
+ui.task_akan_dihapus_permanen_dan_tidak_bis,Task akan dihapus permanen dan tidak bisa dikembalikan.,The task will be permanently deleted and cannot be restored.
+ui.task_dipindah_ke_menu_arsip_dan_bisa_dip,Task dipindah ke menu Arsip dan bisa dipulihkan kapan saja.,The task will be moved to the Archive and can be restored at any time.
+ui.ya_hapus,"Ya, hapus","Yes, delete"
+ui.ya_arsipkan,"Ya, arsipkan","Yes, archive"
+ui.januari,Januari,January
+ui.februari,Februari,February
+ui.maret,Maret,March
+ui.april,April,April
+ui.mei,Mei,May
+ui.juni,Juni,June
+ui.juli,Juli,July
+ui.agustus,Agustus,August
+ui.september,September,September
+ui.oktober,Oktober,October
+ui.november,November,November
+ui.desember,Desember,December
+ui.jan,Jan,Jan
+ui.feb,Feb,Feb
+ui.mar,Mar,Mar
+ui.apr,Apr,Apr
+ui.jun,Jun,Jun
+ui.jul,Jul,Jul
+ui.agu,Agu,Aug
+ui.sep,Sep,Sep
+ui.okt,Okt,Oct
+ui.nov,Nov,Nov
+ui.des,Des,Dec
+ui.x_hari,{0} hari,{0} days
+ui.x_jam,{0} jam,{0} hours
+ui.x_mnt,{0} mnt,{0} min
+ui.x_hari_x_jam,{0} hari {1} jam,{0} days {1} hours
+ui.x_jam_x_mnt,{0} jam {1} mnt,{0} hours {1} min
+ui.1_hari,1 hari,1 day
+ui.1_jam,1 jam,1 hour
+ui.mulai_x_lagi_durasi_x,Mulai {0} lagi · durasi {1},Starts in {0} · duration {1}
+ui.lewat_x_dari_target_durasi_x,Lewat {0} dari target · durasi {1},{0} past target · duration {1}
+ui.sisa_x_durasi_x,Sisa {0} · durasi {1},{0} left · duration {1}
+ui.mulai_x_hari_lagi_x_hari,Mulai {0} hari lagi · {1} hari,Starts in {0} days · {1} days
+ui.lewat_x_hari_dari_target_x_hari,Lewat {0} hari dari target · {1} hari,{0} days past target · {1} days
+ui.hari_ke_x_dari_x_x,Hari ke-{0} dari {1} · {2},Day {0} of {1} · {2}
+ui.sisa_x_hari,sisa {0} hari,{0} days left
+ui.hari_terakhir,hari terakhir,last day
+ui.jam_selesai_tidak_boleh_lebih_awal_dari_,Jam selesai tidak boleh lebih awal dari jam mulai.,The end time can't be earlier than the start time.
+ui.pilih_tanggal_berakhir,Pilih tanggal berakhir,Pick an end date
+ui.mulai_x,Mulai {0},Start {0}
+ui.pilih_tanggal_mulai,Pilih tanggal mulai,Pick a start date
+ui.lalu_pilih_tanggal_berakhir,Lalu pilih tanggal berakhir.,Then pick an end date.
+ui.jam_selesai_harus_setelah_jam_mulai,Jam selesai harus setelah jam mulai.,The end time must be after the start time.
+ui.jam_mulai_harus_sebelum_jam_selesai,Jam mulai harus sebelum jam selesai.,The start time must be before the end time.
+ui.daftar_file_lama_dibersihkan_file_asliny,Daftar file lama dibersihkan (file aslinya aman). Pindahkan .json lama ke folder project di dalam workspace.,The old file list was cleaned up (your original files are safe). Move the old .json files into a project folder inside the workspace.
+ui.workspace_sebelumnya_tidak_ditemukan_ata,Workspace sebelumnya tidak ditemukan atau file penandanya hilang.,The previous workspace was not found or its marker file is missing.
+ui.hapus_subtask,Hapus subtask,Delete subtask
+ui.lepas_tautan,Lepas tautan,Unlink
+ui.catatan_baru_2,Dokumen Baru,New Document
+ui.yakin,Yakin?,Sure?
+ui.buka_project_dulu_untuk_menggunakan_cata,Buka project dulu untuk menggunakan dokumen global.,Open a project first to use global documents.
+ui.hapus_catatan_2,Hapus dokumen?,Delete document?
+ui.x_akan_dihapus_permanen_dan_semua_tautan,"""{0}"" akan dihapus permanen dan semua tautannya ke task akan dilepas.","""{0}"" will be permanently deleted and all its task links will be removed."
+ui.tertaut,✓ Tertaut,✓ Linked
+ui.buka_catatan_ini,Buka dokumen ini,Open this document
+ui.gambar_2,Gambar,Image
+ui.video_2,Video,Video
+ui.audio_2,Audio,Audio
+ui.flowchart_baru_2,Flowchart Baru,New Flowchart
+ui.buka_project_dulu_untuk_menggunakan_flow,Buka project dulu untuk menggunakan flowchart.,Open a project first to use flowcharts.
+ui.hapus_flowchart,Hapus flowchart?,Delete flowchart?
+ui.x_beserta_x_node_dan_x_garisnya_dihapus_,"""{0}"" beserta {1} node dan {2} garisnya dihapus permanen. Tautan ke task dilepas. File asset di folder project tidak ikut terhapus.","""{0}"" along with its {1} nodes and {2} lines will be permanently deleted. Task links will be removed. Asset files in the project folder are not deleted."
+ui.asset,Asset,Asset
+ui.node_kosong,Node kosong,Empty node
+ui.garis_ke_node_itu_sudah_ada,Garis ke node itu sudah ada.,A line to that node already exists.
+ui.hapus_node_2,Hapus node?,Delete node?
+ui.x_dan_semua_garis_yang_tersambung_ke_nod,"""{0}"" dan semua garis yang tersambung ke node ini akan dihapus.","""{0}"" and all lines connected to this node will be deleted."
+ui.hapus_garis,Hapus garis?,Delete line?
+ui.garis_beserta_titik_dan_catatannya_akan_,Garis beserta titik dan catatannya akan dihapus.,The line with its points and notes will be deleted.
+ui.salin_butuh_minimal_1_node_terpilih_gari,Salin butuh minimal 1 node terpilih (garis di antara node ikut tersalin).,Copy needs at least 1 selected node (lines between nodes are copied too).
+ui.disalin_x_node_x_garis_tempel_lewat_tomb,"Disalin: {0} node, {1} garis. Tempel lewat tombol Tempel atau Ctrl+V.","Copied: {0} nodes, {1} lines. Paste with the Paste button or Ctrl+V."
+ui.hapus_yang_dipilih,Hapus yang dipilih?,Delete the selection?
+ui.x_akan_dihapus_garis_yang_tersambung_ke_,{0} akan dihapus. Garis yang tersambung ke node terhapus ikut hilang.,{0} will be deleted. Lines connected to deleted nodes are removed too.
+ui.x_node,{0} node,{0} nodes
+ui.x_garis,{0} garis,{0} lines
+ui.x_titik,{0} titik,{0} points
+ui.1_node,1 node,1 node
+ui.1_garis,1 garis,1 line
+ui.1_titik,1 titik,1 point
+ui.export_butuh_minimal_1_node_terpilih,Export butuh minimal 1 node terpilih.,Export needs at least 1 selected node.
+ui.gagal_membuat_gambar_ukuran_terlalu_besa,Gagal membuat gambar (ukuran terlalu besar?).,Failed to create the image (too large?).
+ui.diekspor_x_x_node_x_garis,"Diekspor: {0} ({1} node, {2} garis).","Exported: {0} ({1} nodes, {2} lines)."
+ui.ganti_asset,📎 Ganti asset,📎 Replace asset
+ui.judul_asset_wajib_diisi,Judul asset (wajib diisi)…,Asset title (required)…
+ui.format_file_tidak_didukung_yang_bisa_dii,"Format file tidak didukung. Yang bisa diimpor: gambar, audio, dan video.","Unsupported file format. You can import: images, audio and video."
+ui.x_file_dilewati_format_belum_didukung,{0} file dilewati (format belum didukung).,{0} files skipped (format not supported yet).
+ui.import_x_belum_diimplementasi_lihat_flow,"Import {0} belum diimplementasi — lihat FLOWCHART-WINDOW-DOC.md bagian ""Import Asset"".","Import of {0} is not implemented yet — see FLOWCHART-WINDOW-DOC.md, section ""Import Asset""."
+ui.preview_x_belum_diimplementasi,Preview {0} belum diimplementasi,Preview of {0} is not implemented yet
+ui.lepas_asset_2,Lepas asset?,Detach asset?
+ui.asset_dilepas_dari_node_ini_dan_node_kem,Asset dilepas dari node ini dan node kembali memakai teks. File asset di folder project tidak dihapus.,The asset is detached from this node and the node goes back to text. The asset file in the project folder is not deleted.
+ui.lepas,Lepas,Detach
+ui.mengimpor_gambar_x_x,Mengimpor gambar {0}/{1}…,Importing image {0}/{1}…
+ui.tidak_ada_project,Tidak ada project,No project
+ui.gambar_rusak,Gambar rusak,Broken image
+ui.file_hilang,File hilang,File missing
+ui.gagal_dimuat,Gagal dimuat,Failed to load
+ui.memuat,Memuat…,Loading…
+ui.gambar_rusak_tidak_bisa_dibaca,Gambar rusak / tidak bisa dibaca.,Broken image / can't be read.
+ui.file_gambar_tidak_ditemukan_di_folder_pr,File gambar tidak ditemukan di folder project.,Image file not found in the project folder.
+ui.gagal_memuat_gambar,Gagal memuat gambar.,Failed to load the image.
+ui.x_gambar_gagal_diimpor,{0} gambar gagal diimpor.,{0} images failed to import.
+ui.x_gambar_diimpor_1_ke_node_ini_x_node_ba,"{0} gambar diimpor (1 ke node ini, {1} node baru).","{0} images imported (1 into this node, {1} new nodes)."
+ui.x_gambar_ditambahkanx,{0} gambar ditambahkan{1}.,{0} images added{1}.
+ui.semua_gambar_gagal_diimpor_x,Semua gambar gagal diimpor ({0}).,All images failed to import ({0}).
+ui.format_tidak_didukung_browser,Format tidak didukung browser,Format not supported by the browser
+ui.audio_rusak_gagal_dibaca,Audio rusak / gagal dibaca,Broken audio / failed to read
+ui.tidak_bisa_diputar,Tidak bisa diputar,Can't be played
+ui.mengimpor_audio_x_x,Mengimpor audio {0}/{1}…,Importing audio {0}/{1}…
+ui.x_audio_gagal_diimpor,{0} audio gagal diimpor.,{0} audio files failed to import.
+ui.x_audio_diimpor_1_ke_node_ini_x_node_bar,"{0} audio diimpor (1 ke node ini, {1} node baru).","{0} audio files imported (1 into this node, {1} new nodes)."
+ui.x_audio_ditambahkanx,{0} audio ditambahkan{1}.,{0} audio files added{1}.
+ui.semua_audio_gagal_diimpor_x,Semua audio gagal diimpor ({0}).,All audio files failed to import ({0}).
+ui.putar_jeda,Putar / jeda,Play / pause
+ui.stop_kembali_ke_awal,Stop (kembali ke awal),Stop (back to start)
+ui.mundur_10_detik,Mundur 10 detik,Back 10 seconds
+ui.putar_jeda_spasi,Putar / jeda (Spasi),Play / pause (Space)
+ui.stop,Stop,Stop
+ui.maju_10_detik,Maju 10 detik,Forward 10 seconds
+ui.mengimpor_video_x_x,Mengimpor video {0}/{1}…,Importing video {0}/{1}…
+ui.mengimpor_video,Mengimpor video…,Importing video…
+ui.x_video_tersimpan_tapi_browser_tidak_bis,"{0} video tersimpan tapi browser tidak bisa membaca formatnya (poster tidak dibuat, mungkin tidak bisa diputar).","{0} videos were saved but the browser can't read their format (no poster created, may not be playable)."
+ui.x_video_gagal_diimpor,{0} video gagal diimpor.,{0} videos failed to import.
+ui.x_video_diimpor_1_ke_node_ini_x_node_bar,"{0} video diimpor (1 ke node ini, {1} node baru).","{0} videos imported (1 into this node, {1} new nodes)."
+ui.x_video_ditambahkanx,{0} video ditambahkan{1}.,{0} videos added{1}.
+ui.semua_video_gagal_diimpor_x,Semua video gagal diimpor ({0}).,All videos failed to import ({0}).
+ui.tanpa_poster,Tanpa poster,No poster
+ui.poster_rusak,Poster rusak,Broken poster
+ui.poster_gagal_dimuat,Poster gagal dimuat,Poster failed to load
+ui.mute_m,Mute (M),Mute (M)
+ui.layar_penuh_f,Layar penuh (F),Fullscreen (F)
+ui.tidak_bisa_memutar_video_ini,Tidak bisa memutar video ini.,Can't play this video.
+ui.format_codec_video_ini_tidak_didukung_br,Format / codec video ini tidak didukung browser.,This video format / codec isn't supported by the browser.
+ui.video_rusak_tidak_bisa_dibaca,Video rusak / tidak bisa dibaca.,Broken video / can't be read.
+ui.file_video_tidak_ditemukan_di_folder_pro,File video tidak ditemukan di folder project.,Video file not found in the project folder.
+ui.gagal_memuat_video,Gagal memuat video.,Failed to load the video.
+css.empty_task,Belum ada task,No tasks yet
+css.empty_today,Drag task ke sini untuk hari ini,Drag a task here for today
+css.empty_archive,Arsip kosong,The archive is empty
+css.empty_done,Belum ada yang selesai,Nothing completed yet
+css.note_task_ph,Tambah catatan…,Add a note…
+css.empty_projects,Belum ada project,No projects yet
+css.empty_notes,Belum ada dokumen,No documents yet
+css.note_ph,Tulis catatan…,Write a note…
+css.empty_flows,Belum ada flowchart,No flowcharts yet
+css.node_ph,"Tulis isi node… (rich text, tanpa batas)","Write node content… (rich text, unlimited)"
+ui.atur_rentang_waktu_project,Atur rentang waktu project,Set the project time range
+ui.zoom_tampilan,Zoom tampilan,Display zoom
+ui.panel_kanban_tetap_berukuran,Panel kanban tetap berukuran sama; teks dan elemen lain ikut berskala.,Kanban panels keep the same size; text and other elements scale.
+ui.warna_aksen,Warna aksen,Accent color
+ui.pilih_warna,Pilih warna…,Pick a color…
+ui.pilih_warna_2,Pilih warna,Pick a color
+ui.reset_ke_default,Reset ke default,Reset to default
+ui.kegelapan_gambar,Kegelapan gambar,Image darkness
+ui.ekspor_catatan_ke_file,Ekspor dokumen ke file,Export document to file
+ui.file_catatan_tidak_ditemukan_0,File dokumen tidak ditemukan: {0},Document file not found: {0}
+ui.gagal_menyimpan_catatan_ke_folder_notes,Gagal menyimpan dokumen ke folder notes.,Failed to save the document to the notes folder.
+ui.catatan_lama_dipindahkan_ke_folder_notes,Dokumen lama dipindahkan ke folder notes.,Old documents were moved to the notes folder.
+ui.catatan_dihapus,Dokumen dihapus.,Document deleted.
+ui.modul_export_belum_dimuat,Modul export belum dimuat.,Export module is not loaded.
+ui.0_akan_dihapus_permanen_beserta_filenya,"""{0}"" akan dihapus permanen beserta filenya di folder notes, dan semua tautannya ke task akan dilepas.","""{0}"" will be permanently deleted along with its file in the notes folder, and all its links to tasks will be removed."
+ui.judul_catatan,Judul dokumen…,Document title…
+ui.hapus_catatan_ini,Hapus dokumen ini,Delete this document
+ui.catatan_diekspor_0,Dokumen diekspor: {0},Document exported: {0}
+ui.gagal_mengekspor_catatan,Gagal mengekspor dokumen.,Failed to export document.
+ui.urungkan_ctrl_z,Urungkan (Ctrl+Z),Undo (Ctrl+Z)
+ui.ulangi_ctrl_y,Ulangi (Ctrl+Y),Redo (Ctrl+Y)
+ui.gaya_paragraf_ctrl_alt_1_6,Gaya paragraf (Ctrl+Alt+1…6),Paragraph style (Ctrl+Alt+1…6)
+ui.perkecil_font_ctrl_shift,Perkecil font (Ctrl+Shift+<),Decrease font size (Ctrl+Shift+<)
+ui.ukuran_font_px,Ukuran font (px),Font size (px)
+ui.perbesar_font_ctrl_shift,Perbesar font (Ctrl+Shift+>),Increase font size (Ctrl+Shift+>)
+ui.tebal_ctrl_b,Tebal (Ctrl+B),Bold (Ctrl+B)
+ui.miring_ctrl_i,Miring (Ctrl+I),Italic (Ctrl+I)
+ui.garis_bawah_ctrl_u,Garis bawah (Ctrl+U),Underline (Ctrl+U)
+ui.coret_ctrl_shift_x,Coret (Ctrl+Shift+X),Strikethrough (Ctrl+Shift+X)
+ui.subskrip_ctrl,Subskrip (Ctrl+=),Subscript (Ctrl+=)
+ui.superskrip_ctrl_shift,Superskrip (Ctrl+Shift+=),Superscript (Ctrl+Shift+=)
+ui.warna_teks,Warna teks,Text color
+ui.warna_highlight,Warna highlight,Highlight color
+ui.hapus_format_ctrl_spasi,Hapus format (Ctrl+Spasi),Clear formatting (Ctrl+Space)
+ui.salin_tempel_gaya_ctrl_shift_c_v,Salin / tempel gaya (Ctrl+Shift+C / V),Copy / paste style (Ctrl+Shift+C / V)
+ui.rata_kiri_ctrl_l,Rata kiri (Ctrl+L),Align left (Ctrl+L)
+ui.rata_tengah_ctrl_e,Rata tengah (Ctrl+E),Align center (Ctrl+E)
+ui.rata_kanan_ctrl_r,Rata kanan (Ctrl+R),Align right (Ctrl+R)
+ui.rata_kiri_kanan_ctrl_j,Rata kiri-kanan (Ctrl+J),Justify (Ctrl+J)
+ui.kurangi_indent_ctrl_shift_m,Kurangi indent (Ctrl+Shift+M),Decrease indent (Ctrl+Shift+M)
+ui.tambah_indent_ctrl_m,Tambah indent (Ctrl+M),Increase indent (Ctrl+M)
+ui.jarak_antar_baris,Jarak antar baris,Line spacing
+ui.daftar_bullet_ctrl_shift_l,Daftar bullet (Ctrl+Shift+L),Bulleted list (Ctrl+Shift+L)
+ui.tipe_bullet,Tipe bullet,Bullet style
+ui.daftar_angka_ctrl_shift_7,Daftar angka (Ctrl+Shift+7),Numbered list (Ctrl+Shift+7)
+ui.tipe_penomoran,Tipe penomoran,Numbering style
+ui.sisipkan_link_ctrl_k,Sisipkan link (Ctrl+K),Insert link (Ctrl+K)
+ui.sisipkan_gambar,Sisipkan gambar,Insert image
+ui.sisipkan_tabel,Sisipkan tabel,Insert table
+ui.tambah_baris_di_atas,Tambah baris di atas,Add row above
+ui.tambah_baris_di_bawah,Tambah baris di bawah,Add row below
+ui.tambah_kolom_di_kiri,Tambah kolom di kiri,Add column left
+ui.tambah_kolom_di_kanan,Tambah kolom di kanan,Add column right
+ui.hapus_baris,Hapus baris,Delete row
+ui.hapus_kolom,Hapus kolom,Delete column
+ui.hapus_tabel,Hapus tabel,Delete table
+ui.tabel,Tabel,Table
+ui.baris,＋ Baris ↑,＋ Row ↑
+ui.baris_2,＋ Baris ↓,＋ Row ↓
+ui.kolom,＋ Kolom ←,＋ Column ←
+ui.kolom_2,＋ Kolom →,＋ Column →
+ui.baris_3,− Baris,− Row
+ui.kolom_3,− Kolom,− Column
+ui.tabel_2,🗑 Tabel,🗑 Table
+ui.paragraf,Paragraf,Paragraph
+ui.judul_1,Judul 1,Heading 1
+ui.judul_2,Judul 2,Heading 2
+ui.judul_3,Judul 3,Heading 3
+ui.judul_4,Judul 4,Heading 4
+ui.judul_5,Judul 5,Heading 5
+ui.judul_6,Judul 6,Heading 6
+ui.bullet_bulat,● Bullet bulat,● Round bullet
+ui.bullet_lingkaran,○ Bullet lingkaran,○ Circle bullet
+ui.bullet_kotak,■ Bullet kotak,■ Square bullet
+ui.angka,Angka,Numbers
+ui.huruf_kecil,Huruf kecil,Lowercase letters
+ui.huruf_besar,Huruf besar,Uppercase letters
+ui.romawi_kecil,Romawi kecil,Lowercase Roman
+ui.romawi_besar,Romawi besar,Uppercase Roman
+ui.otomatis,Otomatis,Automatic
+ui.tanpa_highlight,Tanpa highlight,No highlight
+ui.warna_lain,Warna lain…,More colors…
+ui.hapus_link,Hapus link,Remove link
+ui.ctrl_klik_untuk_membuka,Ctrl+klik untuk membuka,Ctrl+click to open
+ui.fc11_0,☑ Attach task,☑ Attach task
+ui.fc11_1,Buka task,Open task
+ui.fc11_2,Lepas task,Detach task
+ui.fc11_3,Cari task…,Search tasks…
+ui.fc11_4,Task tidak ditemukan,Task not found
+ui.fc11_5,Task tidak ditemukan.,Task not found.
+ui.fc11_6,Belum ada task di board ini.,No tasks on this board yet.
+ui.fc11_8,Tersedia,Available
+ui.fc11_11,⌥ Via node,⌥ Via node
+ui.fc11_13,Tertaut otomatis dari node flowchart. Klik untuk membuka.,Linked automatically from a flowchart node. Click to open.
+ui.fc11_14,Tautan ini otomatis dari node flowchart. Lepas lewat node-nya di flowchart.,This link comes from a flowchart node. Detach it from the node in the flowchart.
+ui.fc11_15,Task tidak ditemukan (mungkin sudah dihapus).,Task not found (it may have been deleted).
+ui.fc11_16,Tutup task yang sedang terbuka dulu.,Close the open task first.
+ui.fc11_17,Gagal membaca folder flowchart.,Could not read the flowchart folder.
+ui.fc11_18,File flowchart rusak dilewati: {0},Skipped corrupted flowchart file: {0}
+ui.fc11_19,Gagal menyimpan flowchart: {0},Failed to save flowchart: {0}
+ui.rn_folder_3,Menyalin folder project… {0} file,Copying project folder… {0} files
+ui.rn_folder_4,Gagal mengganti nama: {0},Failed to rename: {0}
+ui.tag_kelola,Kelola tag,Manage tags
+ui.tag,Tag,Tags
+ui.tag_filter,Filter berdasarkan tag,Filter by tag
+ui.tag_tampil,Tampilkan tag,Show tags
+ui.tag_hapus_filter,Hapus filter,Clear filter
+ui.tag_baru_ph,Nama tag baru…,New tag name…
+ui.tag_hint,"Ketik nama, lalu pilih warna — tag langsung jadi dan siap dipakai di task.","Type a name, then pick a color — the tag is created instantly and ready to use on tasks."
+ui.tag_kosong,"Belum ada tag. Ketik nama di bawah, lalu pilih warna.","No tags yet. Type a name below, then pick a color."
+ui.tag_kosong2,Belum ada tag. Buat lewat tombol tag di pojok kanan atas.,No tags yet. Create them with the tag button at the top right.
+ui.tag_ada,Tag dengan nama itu sudah ada.,A tag with that name already exists.
+ui.tag_isi_nama,"Isi nama tag dulu, lalu pilih warna.","Enter a tag name first, then pick a color."
+ui.tag_hapus,Hapus tag,Delete tag
+ui.tag_ubah_warna,Ubah warna,Change color
+ui.tambah_task,Tambah task,Add task
+ui.pin_atas,Pin ke atas,Pin to top
+ui.pin_lepas,Lepas pin,Unpin
+ui.pin_max,Maksimal {0} project yang bisa di-pin.,You can pin at most {0} projects.
+ui.pin_ok,Project di-pin ke atas.,Project pinned to the top.
+ui.pin_off,Pin project dilepas.,Project unpinned.
+ui.catatan_tinggi,Drag untuk ubah tinggi,Drag to change height
+fc.task_btn,Import task dari board sebagai node,Import a board task as a node
+fc.group_btn,Tambah group panel,Add group panel
+fc.import_task,Import task sebagai node,Import task as node
+fc.import_hint,Klik task untuk menambahkannya sebagai node. Klik node task di canvas untuk membuka task dan catatannya.,Click a task to add it as a node. Click a task node on the canvas to open the task and its notes.
+fc.nama_group,Nama group…,Group name…
+fc.atur_group,Atur group,Group settings
+fc.kunci,🔒 Kunci,🔒 Lock
+fc.buka_kunci,🔓 Buka kunci,🔓 Unlock
+fc.kunci_isi,🔒 Kunci isi,🔒 Lock contents
+fc.buka_kunci_isi,🔓 Buka kunci isi,🔓 Unlock contents
+fc.node_terkunci,Node terkunci. Pakai tombol Buka kunci untuk mengedit.,Node is locked. Use Unlock to edit it.
+fc.hapus_group,Hapus group?,Delete group?
+ui.perf_0,Umum,General
+ui.perf_1,Performance,Performance
+ui.perf_2,Aktifkan efek blur,Enable blur effect
+ui.perf_3,"Efek kaca (glass) pada panel, window, dan dialog. Jika dimatikan diganti transparansi biasa. Blur gambar latar tidak terpengaruh.","Glass effect on panels, windows, and dialogs. When off, plain transparency is used instead. Background image blur is not affected."
+ui.perf_4,Entertain me,Entertain me
+ui.perf_5,"Animasi garis flowchart, node, transisi, dan semua animasi lain. Jika dimatikan, tampilan benar-benar statis.","Flowchart line animations, nodes, transitions, and every other animation. When off, the UI is completely static."
+ui.perf_b0,Putar video otomatis,Autoplay video
+ui.perf_b1,"Video di kartu node flowchart berjalan sendiri. Jika dimatikan, kartu hanya menampilkan poster; video tetap bisa diputar lewat preview.","Videos on flowchart node cards play on their own. When off, cards show only the poster; videos can still be played in the preview."
+ui.perf_b2,Musik latar,Background music
+ui.perf_b3,"Audio flowchart tetap berjalan di latar walau detail atau preview ditutup. Jika dimatikan, audio otomatis berhenti saat flowchart ditutup atau disembunyikan.","Flowchart audio keeps playing in the background even if the details or preview are closed. When off, audio stops automatically when the flowchart is closed or hidden."
+ui.perf_b4,Aktifkan audio spectrum,Enable audio spectrum
+ui.perf_b5,"Gelombang spectrum pada node audio flowchart. Jika dimatikan, spectrum statis.","Spectrum waveform on flowchart audio nodes. When off, the spectrum is static."
+ui.zoom_keluar,Zoom keluar,Zoom out
+ui.zoom_masuk,Zoom masuk,Zoom in
+ui.zoom,Zoom,Zoom
+ui.ukuran_asli_100,Ukuran asli (100%),Actual size (100%)
+ui.pas_lebar_halaman,Pas lebar halaman,Fit page width
+ui.hal_0_1,Hal {0} / {1},Page {0} / {1}
+ui.daftar_isi_ctrl_alt_t,Daftar isi (Ctrl+Alt+T),Table of contents (Ctrl+Alt+T)
+ui.daftar_isi,Daftar Isi,Table of Contents
+ui.belum_ada_judul,(Belum ada judul. Pakai Judul 1–6),(No headings yet. Use Heading 1–6)
+ui.ketik_nama_file,Ketik nama file di bawah untuk melanjutkan:,Type the file name below to continue:
+ui.nama_file,Nama file…,File name…
+ui.belum_ada_dokumen,Belum ada dokumen. Buat dulu via tombol Documents.,No documents yet. Create one with the Documents button.
+ui.export_md_tanpa_gambar,Export Markdown tidak tersedia untuk dokumen yang berisi gambar.,Markdown export is not available for documents that contain images.
+ui.tidak_tersedia_berisi_gambar,Tidak tersedia: dokumen berisi gambar,Unavailable: document contains images
+ui.tersimpan_ctrl_s,Tersimpan (Ctrl+S) ✓,Saved (Ctrl+S) ✓
+ui.tidak_ada_project_aktif_simpan,Tidak ada project aktif untuk disimpan.,No active project to save.
+ui.gagal_menyimpan_project,Gagal menyimpan project.,Failed to save the project.
+ui.margin_halaman,Margin halaman,Page margins
+ui.atas,Atas,Top
+ui.bawah,Bawah,Bottom
+ui.kiri,Kiri,Left
+ui.kanan,Kanan,Right
+ui.normal,Normal,Normal
+ui.sempit,Sempit,Narrow
+ui.sedang,Sedang,Moderate
+ui.lebar,Lebar,Wide
+ui.default,Default,Default
+ui.margin_btn,Margin ▾,Margins ▾
+ui.margin_tip,Margin halaman (atas, bawah, kiri, kanan),Page margins (top, bottom, left, right)
+ui.tempel_btn,Tempel,Paste
+ui.ico_0,Kunci,Lock
+ui.ico_1,Buka kunci,Unlock
+ui.ico_2,Kunci isi,Lock contents
+ui.ico_3,Buka kunci isi,Unlock contents
+ui.ico_4,Hapus node,Delete node
+ui.ico_5,Import asset,Import asset
+ui.ico_6,Ganti asset,Replace asset
+ui.ico_7,Titik,Point
+ui.ico_8,Via node,Via node
+ui.ico_9,Tampilkan di folder,Show in folder
+ui.ico_10,Pulihkan,Restore
+ui.ico_11,Export,Export
+ui.dup_0,Aplikasi sedang terbuka di tempat lain,The app is open somewhere else
+ui.dup_1,PEMSTD BOARD hanya bisa dibuka di satu jendela dalam satu waktu supaya data project tidak bentrok.,PEMSTD BOARD can only be open in one window at a time so your project data does not conflict.
+ui.dup_2,"Tutup jendela atau tab lainnya, lalu halaman ini akan terbuka otomatis.",Close the other window or tab and this page will open automatically.
+ui.dup_3,Menunggu jendela lain ditutup…,Waiting for the other window to close…
+ui.dup_4,Coba lagi,Try again
+ui.dup_5,Tutup jendela ini,Close this window
+ui.dup_6,Jendela ini tidak bisa ditutup otomatis. Tutup lewat tombol X di jendela / tab ini.,This window cannot be closed automatically. Close it with the X button of this window / tab.
+ui.dup_7,Masih terbuka di jendela lain.,Still open in another window.
+ui.0_kata,{0} kata,{0} words
+ui.0_baris,{0} baris,{0} lines
+ui.0_karakter,{0} karakter,{0} characters
+ui.mw_0,Dibuka di jendela lain,Open in another window
+ui.mw_1,Klik untuk pindah ke jendela yang membukanya,Click to switch to the window that has it open
+ui.mw_2,Project “{0}” sedang dibuka di jendela lain — jendela itu difokuskan.,Project “{0}” is open in another window — focusing that window.
+ui.mw_3,Project ini sedang dibuka di jendela lain.,This project is open in another window.
+ui.mw_4,Pilih tag,Choose tags
+ui.mw_5,{0} tag dipilih,{0} tags selected
+ui.mw_7,Warna kustom,Custom color
+ui.mw_8,Tambah tag,Add tag
+ui.mw_9,"Ketik nama, pilih warna, lalu tekan Enter atau tombol +.","Type a name, pick a color, then press Enter or the + button."
+ui.mw_10,Salin semua catatan,Copy all notes
+ui.mw_11,Catatan disalin ke clipboard.,Note copied to clipboard.
+ui.mw_12,Catatan masih kosong.,Note is empty.
+ui.mw_13,Gagal menyalin catatan.,Failed to copy note.
+ui.mw_eye,Ambil warna dari layar,Pick color from screen
+fc.limit_chars,Isi node dibatasi maksimal 1000 karakter.,Node content is limited to 1000 characters.
+fc.count_chars,{0} / 1000 karakter,{0} / 1000 characters
+ui.tagx_hint,Klik = tampilkan · Klik kanan = coret & sembunyikan sementara,Click = show · Right-click = strike out & hide temporarily
+ui.tagx_chip,Drag ke node task untuk memberi tag · Klik kanan untuk mengecualikan sementara,Drag onto a task node to tag it · Right-click to exclude temporarily
+ui.plk_3,Terakhir dilihat,Last seen
+ui.pv_0,Mode preview (hanya baca),Preview mode (read-only)
+ui.pv_1,Kembali ke mode edit,Back to edit mode
+ui.pv_2,Belum ada deadline,No deadline yet
+ui.pv_3,Drag keluar aplikasi butuh plugin drag (lihat CATATAN.md).,Dragging out of the app needs the drag plugin (see CATATAN.md).
+ui.pv_4,Preview,Preview
+ui.pv_5,Deadline,Deadline
+ui.rm_0,Rentang terlalu pendek untuk jumlah section roadmap.,Range is too short for the number of roadmap sections.
+ui.rm_1,Roadmap ikut terhapus. Klik sekali lagi untuk konfirmasi.,The roadmap will be deleted too. Click again to confirm.
+ui.rm_2,waktu terpakai,time elapsed
+ui.rm_3,sisa,left:
+ui.rm_4,hari,days
+ui.rm_5,Nama section,Section name
+ui.rm_6,Tanggal mulai,Start date
+ui.rm_7,Tanggal selesai,End date
+ui.rm_8,Warna,Color
+ui.rm_9,Hapus section,Delete section
+ui.rm_10,Hapus?,Delete?
+ui.rm_11,Rentang deadline sudah penuh. Perkecil salah satu section dulu.,The deadline range is full. Shrink a section first.
+ui.rm_12,Belum ada section. Tambahkan tahap pertama project.,No sections yet. Add the first project stage.
+ui.rm_13,+ Tambah section,+ Add section
+ui.rm_20,Section roadmap,Roadmap section
+ui.rm_21,Tanpa section,No section
+ui.rm_22,Deadline task di luar tanggal section ini.,The task deadline is outside this section's dates.
+ui.rm_23,Buka Roadmap Timeline,Open Roadmap Timeline
