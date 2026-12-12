@@ -23,7 +23,6 @@
 - [13. Kontrak backend Rust: command, event, dan bentuk data](#13-kontrak-backend-rust-command-event-dan-bentuk-data)
 - [14. Plugin, izin (capabilities) & konfigurasi Tauri](#14-plugin-izin-capabilities--konfigurasi-tauri)
 - [15. Alur lintas modul (ringkas)](#15-alur-lintas-modul-ringkas)
-- [16. Review: temuan, risiko, dan daftar periksa](#16-review-temuan-risiko-dan-daftar-periksa)
 
 ---
 
