@@ -14,7 +14,7 @@ Dibangun dengan **Tauri v2 + Rust**, installer **< 5 MB**, data tersimpan di dri
 [![Platform](https://img.shields.io/badge/Windows-10%2F11-0078D4?logo=windows)](https://github.com/DEEOGIKK/board.pemstd.versions/releases/latest)
 [![Size](https://img.shields.io/badge/installer-%3C%205%20MB-8b5cf6)](https://github.com/DEEOGIKK/board.pemstd.versions/releases/latest)
 
-[**Download**](https://github.com/DEEOGIKK/board.pemstd.versions/releases/latest) · [Website](https://board.pemstd.my.id) · [Dokumentasi teknis](pemstd-board-tauri.md)
+[**Download**](https://github.com/DEEOGIKK/board.pemstd.versions/releases/latest) · [Website](https://board.pemstd.my.id) · [Dokumentasi teknis](docs/pemstd-board-tauri.md)
 
 <br>
 
@@ -61,7 +61,7 @@ Dibangun dengan **Tauri v2 + Rust**, installer **< 5 MB**, data tersimpan di dri
 | **Pengaturan** | Bahasa ID/EN, tema Gelap/Terang/OS, warna aksen, zoom 50–150%, latar belakang kanban, efek task selesai |
 | **Desktop** | Window frameless, snap window, F11 fullscreen, konfirmasi tutup, auto-update via GitHub Releases |
 
-Dokumentasi lengkap (arsitektur, struktur data, kontrak command Rust) ada di [`pemstd-board-tauri.md`](pemstd-board-tauri.md).
+Dokumentasi lengkap (arsitektur, struktur data, kontrak command Rust) ada di [`pemstd-board-tauri.md`](docs/pemstd-board-tauri.md).
 
 ---
 
